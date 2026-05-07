@@ -1,0 +1,4 @@
+# Ignorar basura de macOS y Python
+.DS_Store
+__pycache__/
+*.pyc
